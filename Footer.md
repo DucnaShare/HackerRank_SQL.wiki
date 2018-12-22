@@ -1,0 +1,1 @@
+Document of project HackerRank_SQL
