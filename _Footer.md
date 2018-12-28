@@ -1,6 +1,1 @@
-dsfssdfsfsdsfd
-
-sdffd
-fds
-sfd
-fdssfd
+Lesson 1 - 5 of Tedu: Learn SQL Server Basic
